@@ -1,0 +1,11 @@
+{
+  "@@locale": "he",
+  "appTitle": "ארכיטקטורה נקייה לתכונות",
+  "settingsTitle": "הגדרות",
+  "languageSectionTitle": "שפה",
+  "notificationsTitle": "אפשר התראות",
+  "englishLabel": "אנגלית",
+  "hebrewLabel": "עברית",
+  "saveSuccess": "ההגדרות עודכנו בהצלחה",
+  "genericError": "משהו השתבש"
+}

@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "Clean Feature Architecture",
+  "settingsTitle": "Settings",
+  "languageSectionTitle": "Language",
+  "notificationsTitle": "Enable notifications",
+  "englishLabel": "English",
+  "hebrewLabel": "Hebrew",
+  "saveSuccess": "Settings updated successfully",
+  "genericError": "Something went wrong"
+}
